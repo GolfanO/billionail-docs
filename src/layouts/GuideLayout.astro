@@ -43,6 +43,10 @@ const hub = [
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		<meta name="theme-color" content="#e11d48" />
+		<!-- คู่มือภายในสำหรับพนักงาน: ไม่ให้ขึ้นในผลค้นหา Google / Bing
+		     (GitHub Pages ตั้ง X-Robots-Tag ไม่ได้ และห้าม Disallow ใน robots.txt
+		     เพราะ Google จะอ่าน noindex ไม่เจอ) -->
+		<meta name="robots" content="noindex, nofollow" />
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
